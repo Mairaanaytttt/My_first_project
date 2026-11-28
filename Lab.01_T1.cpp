@@ -14,7 +14,7 @@ int main()
     cout << "==================================\n";
     cout << "        STUDENT PROFILE/n";
     cout << "==================================\n";
-    cout << "Name\t: Maira Muhhal\n";
+    cout << "Name\t: Maira Mughal\n";
     cout << "Roll No\t: 28-SET-01\n";
     cout << "Program\t: BS SE Technology\n";
     cout << "Semester\t: 1\n";
